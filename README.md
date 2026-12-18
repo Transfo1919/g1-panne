@@ -5,6 +5,9 @@ Il sert à garder une trace datée des constats et à préparer les échanges av
 
 Message prêt pour le support : [SUPPORT_UNITREE_en.md](SUPPORT_UNITREE_en.md).
 
+Rapport de diagnostic : [DIAGNOSTIC_SON_USB_FR.pdf](DIAGNOSTIC_SON_USB_FR.pdf) et sa version anglaise pour Unitree
+[DIAGNOSTIC_SON_USB_ENG.pdf](DIAGNOSTIC_SON_USB_ENG.pdf). Sources et données brutes : [diagnostic/](diagnostic/).
+
 ## Contexte
 
 | | |

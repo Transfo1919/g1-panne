@@ -1,0 +1,6 @@
+# Essai haut-parleur intégré, 18/12/2026, Orin NX, agent (main.py) arrêté
+# SDK officiel unitree_sdk2_python, AudioClient, interface eth0, domaine 0
+volume (0, {'volume': 100})
+10:50:14 TtsMaker("test robot", 1) -> 0
+10:50:18 PlayStream bip 880 Hz 1 s, PCM 16 kHz mono 16 bits -> (0, '')
+# Constat humain sur place : aucun son entendu pour les deux commandes.

@@ -1,0 +1,29 @@
+# Orin NX, journal noyau du dÃ©marrage en cours (horloge Paris ; horodatage de dÃ©marrage = horloge RTC avant NTP)
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2: new high-speed USB device number 2 using tegra-xusb
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2: New USB device found, idVendor=0bda, idProduct=5411, bcdDevice= 1.04
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2: Product: 4-Port USB 2.0 Hub
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 2-2: new SuperSpeed Gen 1 USB device number 2 using tegra-xusb
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 2-2: New USB device found, idVendor=0bda, idProduct=0411, bcdDevice= 1.04
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 2-2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 2-2: Product: 4-Port USB 3.0 Hub
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2.4: new high-speed USB device number 3 using tegra-xusb
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2.4: New USB device found, idVendor=0bda, idProduct=a85b, bcdDevice= 0.00
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2024-06-17T22:29:39+0200 ubuntu kernel: usb 1-2.4: Product: 802.11ax WLAN Adapter
+
+# Thor, journal noyau du dÃ©marrage en cours (horloge UTC+8 : retirer 7 h pour l'heure de Paris ; horodatage de dÃ©marrage = RTC avant NTP)
+2025-07-02T22:04:32+08:00 tegra-ubuntu kernel: usb 1-3: new full-speed USB device number 2 using tegra-xusb
+2025-07-02T22:04:32+08:00 tegra-ubuntu kernel: usb 2-3: new SuperSpeed Plus Gen 2x1 USB device number 2 using tegra-xusb
+2025-07-02T22:04:32+08:00 tegra-ubuntu kernel: usb 1-4: new high-speed USB device number 3 using tegra-xusb
+2025-07-02T22:04:32+08:00 tegra-ubuntu kernel: usb 1-4.1: new full-speed USB device number 4 using tegra-xusb
+2025-07-02T22:04:32+08:00 tegra-ubuntu kernel: usb 1-4.2: new high-speed USB device number 5 using tegra-xusb
+2026-12-18T17:25:40+08:00 tegra-ubuntu kernel: usb 2-1: new SuperSpeed USB device number 3 using tegra-xusb
+2026-12-18T17:25:40+08:00 tegra-ubuntu kernel: usb 1-2: new high-speed USB device number 6 using tegra-xusb
+2026-12-18T17:25:41+08:00 tegra-ubuntu kernel: usb 2-1.1: new SuperSpeed USB device number 4 using tegra-xusb
+2026-12-18T17:25:41+08:00 tegra-ubuntu kernel: usb 1-2.1: new high-speed USB device number 7 using tegra-xusb
+2026-12-18T17:26:41+08:00 tegra-ubuntu kernel: usb 1-2.2: new high-speed USB device number 8 using tegra-xusb
+2026-12-18T17:26:42+08:00 tegra-ubuntu kernel: usb 1-2.2: USB disconnect, device number 8
+2026-12-18T17:26:42+08:00 tegra-ubuntu kernel: usb 1-2.2: new high-speed USB device number 9 using tegra-xusb
+2026-12-18T17:42:01+08:00 tegra-ubuntu kernel: usb 1-2.2: USB disconnect, device number 9
+2026-12-18T17:42:05+08:00 tegra-ubuntu kernel: usb 1-2.3: new high-speed USB device number 10 using tegra-xusb
