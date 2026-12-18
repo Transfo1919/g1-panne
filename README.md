@@ -13,7 +13,7 @@ Message prêt pour le support : [SUPPORT_UNITREE_en.md](SUPPORT_UNITREE_en.md).
 | Intervention | **carte mère remplacée**, tous les câbles rebranchés |
 | Vérification | branchements **vérifiés par Unitree** |
 | Date du remplacement | _à compléter_ |
-| Carte concernée | _à compléter (carte principale du robot ? carte de l'Orin ?)_ |
+| Carte concernée | **carte principale du robot**, celle qui porte le firmware Unitree (contrôle des moteurs, service vocal). L'Orin et le Thor n'ont pas été changés |
 | Référence du ticket Unitree | _à compléter_ |
 | Firmware | 1.5.6 (relevé en novembre 2026) |
 
@@ -66,7 +66,7 @@ Les relevés se refont avec [diag/](diag/) (lecture seule, ne fait aucun bruit n
 
 1. Pourquoi le service vocal répond 0 à `TtsMaker` et `PlayStream` sans rien jouer, alors que le son de mise à jour firmware sort ?
 2. Que signifie l'état `32` de `rt/lf/mainboardstate` ?
-3. Après le remplacement de la carte mère, faut-il une mise à jour ou une configuration du service vocal (Vui_Service) ?
+3. La nouvelle carte principale porte le firmware : faut-il le réinstaller, ou configurer le service vocal (Vui_Service), après le remplacement ?
 4. Les ports USB exposés (Orin et Thor) dépendent-ils de la carte remplacée ? Le hub et la RealSense absents au démarrage sont-ils liés ?
 
 ## Journal

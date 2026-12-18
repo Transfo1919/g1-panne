@@ -4,7 +4,7 @@
 
 Hello,
 
-Our G1 EDU (29 DoF, Jetson Orin NX + Jetson Thor) had its main board replaced. All cables were reconnected
+Our G1 EDU (29 DoF, Jetson Orin NX + Jetson Thor) had its main board replaced (the robot's main control board that holds the Unitree firmware; the Orin NX and Thor were not changed). All cables were reconnected
 and the connections were checked by Unitree. Since then, several functions do not work.
 
 **Robot:** serial number _to fill_, firmware 1.5.6, Vui_Service version _to fill_.
@@ -37,7 +37,7 @@ and the connections were checked by Unitree. Since then, several functions do no
 ## Questions
 
 1. Why does the voice service return success for `TtsMaker` and `PlayStream` while no sound is played?
-2. Does the new main board need a voice service update or configuration?
+2. The new main board holds the firmware: does it need a firmware reinstall, or a voice service (Vui_Service) update or configuration?
 3. What does `mainboardstate.state = 32` mean?
 4. Can the missing USB devices at boot be related to the main board replacement?
 
