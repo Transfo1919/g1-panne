@@ -12,8 +12,8 @@ and the connections were checked by Unitree. Since then, several functions do no
 
 ## 1. Built-in speaker is silent
 
-- The speaker plays sound **only during firmware updates**.
-- Mode change announcements are no longer played.
+- After the main board replacement we ran a firmware update: **sound was played during the update**.
+- After the update, in normal use with the remote control, **no sound at all** (no mode change announcements).
 - Test on 2026-12-18 with the official `unitree_sdk2_python`, no other audio program running:
   - `AudioClient.GetVolume()` returns `0`, volume 100.
   - `AudioClient.TtsMaker("test robot", 1)` returns `0`: **no sound**.

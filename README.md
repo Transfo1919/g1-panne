@@ -21,7 +21,7 @@ Message prêt pour le support : [SUPPORT_UNITREE_en.md](SUPPORT_UNITREE_en.md).
 
 | Élément | État le 18/12/2026 | Depuis |
 |---|---|---|
-| Haut-parleur intégré | **muet** : ni annonces de mode, ni synthèse vocale, ni son envoyé par le SDK. Parle seulement pendant les mises à jour firmware | vers le 17/11/2026, toujours présent |
+| Haut-parleur intégré | **muet** : ni annonces de mode à la télécommande, ni synthèse vocale, ni son envoyé par le SDK. Parle seulement pendant les mises à jour firmware, y compris celle faite après le remplacement de la carte | vers le 17/11/2026, toujours présent |
 | Haut-parleur USB Anker PowerConf (sur l'Orin) | **non détecté** : aucune connexion USB depuis le démarrage | 18/12/2026 |
 | Hub USB des 3 caméras HBVCAM (sur le Thor, prise 2) | **absent au démarrage**, revenu après rebranchement | 18/12/2026 |
 | Caméra du nez | revenue après rebranchement, mais sur une autre prise (2.3 au lieu de 2.1.2) | 18/12/2026 |
@@ -74,7 +74,8 @@ Les relevés se refont avec [diag/](diag/) (lecture seule, ne fait aucun bruit n
 | Date | Événement |
 |---|---|
 | ~17/11/2026 | haut-parleur intégré muet, passage au haut-parleur USB Anker |
-| _à compléter_ | remplacement de la carte mère, branchements vérifiés par Unitree |
+| _à compléter_ | remplacement de la carte principale (firmware), branchements vérifiés par Unitree |
+| _à compléter_ | mise à jour firmware après le remplacement : **son entendu pendant la mise à jour** ; ensuite, en utilisation à la télécommande, **aucun son** |
 | 18/12/2026 10:17 | démarrage ; hub caméras, RealSense et Anker absents |
 | 18/12/2026 10:40 | caméra du nez rebranchée en prise 2.3, liens refaits sur le Thor, suivi des visages reparti |
 | 18/12/2026 10:50 | essai haut-parleur intégré : commandes acceptées, aucun son |
